@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <!-- другой сайт не сможет отправить форму от имени пользователя (CSRF) -->
+    <CookieProcessor sameSiteCookies="strict"/>
+    <!-- не сохраняем сессии между перезапусками -->
+    <Manager pathname=""/>
+</Context>
